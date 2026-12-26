@@ -11,9 +11,9 @@ export const siteConfig = {
     firstName: 'Naksh',
     lastName: 'Mirg',
     monogram: 'NM',
-    role: 'Builder · Curious Mind · Technologist',
+    role: 'Minecrafter · Youtuber · Student',
     tagline: 'Exploring the space where clean engineering, thoughtful design, and curiosity meet.',
-    location: 'India',
+    location: 'Delhi, India',
     status: 'Open to ideas & conversations',
   },
 
@@ -27,15 +27,15 @@ export const siteConfig = {
   about: {
     eyebrow: '02 / About',
     statement:
-      'I enjoy turning rough curiosity into crisp, tactile experiences—balancing technical depth with a quiet, minimal sense of craft.',
+      'I build worlds in Minecraft, film and edit YouTube videos, and tinker with the technical side behind both.',
     paragraphs: [
-      'I’m Naksh Mirg—drawn to ideas that feel sharp, purposeful, and built to last. Whether I’m diving into software, experimenting with visual interfaces, or learning something completely outside my comfort zone, I care most about the details people actually feel when they interact with something.',
-      'This corner of the web is a living snapshot of what keeps me energized right now: the subjects I love studying, the creative hobbies that reset my focus, and an ever-evolving playground for interactive 3D craft.',
+      'I am Naksh Mirg—a student in Delhi who mixes a technical portfolio with everyday creator work. On one side, I run multiplayer setups like SurvivalServerSMP on Aternos and mess with interactive 3D web stuff; on the other, I write, record, and cut YouTube videos that actually hold attention.',
+      'This site tracks what I am building right now—from survival server experiments and video pacing to quiet offline resets.',
     ],
     highlights: [
-      { label: 'Focus', value: 'Technology, Design & Interactive Craft' },
-      { label: 'Approach', value: 'Minimal by default, intentional in detail' },
-      { label: 'Based In', value: 'India — Working globally' },
+      { label: 'Focus', value: 'Minecraft Servers, YouTube & Technical Craft' },
+      { label: 'Approach', value: 'Practical builds, clean cuts, zero fluff' },
+      { label: 'Based In', value: 'Delhi, India — Creating online' },
     ],
   },
 
@@ -43,7 +43,7 @@ export const siteConfig = {
     eyebrow: '03 / Interests & Hobbies',
     heading: 'What keeps me curious.',
     subheading:
-      'A blend of disciplines I study seriously and personal pursuits I enjoy off the clock.',
+      'The projects I dig into on screen and the tactile habits that keep my head clear off it.',
     filters: [
       { id: 'all', label: 'All' },
       { id: 'interest', label: 'Interests' },
@@ -51,81 +51,122 @@ export const siteConfig = {
     ],
     items: [
       {
-        id: 'creative-tech',
+        id: 'minecraft-servers',
         category: 'interest',
         index: '01',
+        title: 'Minecraft & Server Hosting',
+        subtitle: 'SurvivalServerSMP · Aternos & World Building',
+        description:
+          'Hosting and managing survival worlds like SurvivalServerSMP on Aternos—handling player sessions, configs, backups, and gameplay ideas.',
+        tags: ['Minecraft', 'SurvivalServerSMP', 'Aternos'],
+      },
+      {
+        id: 'youtube-creation',
+        category: 'interest',
+        index: '02',
+        title: 'YouTube & Video Craft',
+        subtitle: 'Scripting, Pacing & Creator Workflows',
+        description:
+          'Turning raw gameplay and technical experiments into watchable episodes with tighter hooks, clean audio, and thumbnails that earn the click.',
+        tags: ['YouTube', 'Editing', 'Storytelling'],
+      },
+      {
+        id: 'creative-tech',
+        category: 'interest',
+        index: '03',
         title: 'Creative Technology',
         subtitle: 'Interactive Web & Real-Time Graphics',
         description:
-          'Building fluid, expressive digital experiences with modern web standards, shaders, and real-time 3D motion.',
-        tags: ['Three.js', 'Motion', 'WebGL'],
+          'Experimenting with Three.js, shaders, and browser-based 3D scenes to see how far a lightweight portfolio can push.',
+        tags: ['Three.js', 'WebGL', 'Motion'],
       },
       {
         id: 'product-design',
         category: 'interest',
-        index: '02',
+        index: '04',
         title: 'Product & Visual Design',
         subtitle: 'Interfaces, Typography & Systems',
         description:
-          'Studying how hierarchy, negative space, contrast, and micro-interactions turn complex tools into calm experiences.',
-        tags: ['UI Systems', 'Typography', 'Craft'],
+          'Paying attention to spacing, contrast, HUD clarity, and layout hierarchy so tools and pages feel immediate rather than crowded.',
+        tags: ['UI Systems', 'Typography', 'Layout'],
       },
       {
         id: 'systems-ai',
         category: 'interest',
-        index: '03',
+        index: '05',
         title: 'Software & Emerging AI',
-        subtitle: 'Problem Solving & Modern Architecture',
+        subtitle: 'Debugging, Configs & Fast Workflows',
         description:
-          'Exploring fast, reliable engineering patterns and practical ways intelligent software augments everyday creativity.',
-        tags: ['Engineering', 'AI Tools', 'Performance'],
+          'Using code, automation, and AI tools to speed up research, troubleshoot server issues, and ship small personal builds.',
+        tags: ['Engineering', 'AI Tools', 'Automation'],
+      },
+      {
+        id: 'tai-chi',
+        category: 'hobby',
+        index: '06',
+        title: 'Tai Chi',
+        subtitle: 'Balance, Breath & Slow Control',
+        description:
+          'Training slow, deliberate movement patterns to reset posture, patience, and focus between long screen sessions.',
+        tags: [ 'Mobility', 'Discipline'],
+      },
+      {
+        id: 'origami-paper-craft',
+        category: 'hobby',
+        index: '07',
+        title: 'Origami & Paper Craft',
+        subtitle: 'Folds, Tension & Physical Models',
+        description:
+          'Folding flapping birds and geometric paper pieces—plus hands-on builds like textured salt-and-watercolor terrain models.',
+        tags: [ 'Models'],
       },
       {
         id: 'photography',
         category: 'hobby',
-        index: '04',
+        index: '08',
         title: 'Photography',
-        subtitle: 'Light, Geometry & Minimal Scenes',
+        subtitle: 'Light, Geometry & Street Frames',
         description:
-          'Capturing quiet moments, sharp shadows, architectural lines, and late-night city reflections.',
+          'Catching strong shadows, repeating lines, and late-evening reflections around the city without over-editing.',
         tags: ['Composition', 'Night Shots', 'Minimal'],
       },
       {
         id: 'music-sound',
         category: 'hobby',
-        index: '05',
+        index: '09',
         title: 'Music & Sound',
-        subtitle: 'Deep Focus & Acoustic Discovery',
+        subtitle: 'Editing Tracks & Ambient Focus',
         description:
-          'Curating atmospheric playlists, discovering genre-bending artists, and appreciating crisp sound design.',
-        tags: ['Ambient', 'Playlists', 'Acoustics'],
+          'Dialing in background beds, transitions, and sound cues for videos—and keeping separate playlists for late-night study.',
+        tags: ['Sound Design', 'Playlists', 'Acoustics'],
       },
       {
         id: 'travel-explore',
         category: 'hobby',
-        index: '06',
+        index: '10',
         title: 'Exploration & Architecture',
-        subtitle: 'New Places & Spatial Design',
+        subtitle: 'Neighborhoods, Scale & Sightlines',
         description:
-          'Taking long walks in unfamiliar cities, noticing how physical spaces shape mood, rhythm, and human connection.',
-        tags: ['Travel', 'Spaces', 'Inspiration'],
+          'Walking new routes to study how courtyards, transit hubs, and facades feel in person compared to on a map.',
+        tags: ['Travel', 'Architecture', 'Observation'],
       },
     ],
   },
 
   connect: {
     eyebrow: '04 / Connect',
-    heading: 'Let’s build something worth remembering.',
+    heading: 'Watch the channel or reach out.',
     subheading:
-      'Always happy to connect over creative projects, thoughtful engineering, or simply a good conversation.',
+      'Open to server collabs, video ideas, technical feedback, or a straightforward note.',
     email: 'hello@nakshmirg.com',
     socials: [
+      { label: 'YouTube', href: 'https://youtube.com/@nakshmirg', handle: '@nakshmirg' },
       { label: 'GitHub', href: 'https://github.com/', handle: '@nakshmirg' },
       { label: 'LinkedIn', href: 'https://linkedin.com/', handle: 'in/nakshmirg' },
       { label: 'X / Twitter', href: 'https://x.com/', handle: '@nakshmirg' },
       { label: 'Instagram', href: 'https://instagram.com/', handle: '@nakshmirg' },
     ],
-    footerNote: 'Designed with an AMOLED obsidian canvas and real-time Three.js lighting.',
+    footerNote: 'Built with an AMOLED obsidian canvas, Three.js lighting, and a single config file.',
   },
 
   moods: {
